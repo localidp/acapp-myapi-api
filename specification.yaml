@@ -1,0 +1,11 @@
+openapi: 3.0.3
+info:
+  title: myapi
+  description: |-
+    my new api
+  version: 'v1'
+servers:
+  - url: "http://localhost:8080"
+  - url: "https://microcks-microcks.apps.sno.myocp.net/rest/myapi/v1"
+paths: {}
+schemas: {}

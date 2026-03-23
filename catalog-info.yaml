@@ -1,0 +1,24 @@
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: "myapi"
+  title: "myapi"
+  description: "my new api"
+  annotations:
+    backstage.io/spectral-ruleset-url: https://raw.githubusercontent.com/acapp/spectral-rules/main/ruleset.yaml
+  links:
+    - url: https://registry-apicurio-registry.apps.sno.myocp.net/ui/artifacts/com.redhat.demo.acapp/myapi/versions/latest
+      title: Apicurio Registry
+      icon: web
+    - url: https://microcks-microcks.apps.sno.myocp.net/#/services?name=myapi
+      title: Microcks
+    - url: https://microcks-microcks.apps.sno.myocp.net/rest/myapi/v1
+      title: Mock
+      icon: web
+spec:
+  type: openapi
+  system: system:default/acapp
+  owner: group:default/martin sauve
+  lifecycle: production
+  definition:
+    $openapi: https://github.com/localidp/acapp-myapi-api/blob/main/specification.yaml
